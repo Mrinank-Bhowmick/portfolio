@@ -1,6 +1,27 @@
 const Experience = () => {
   const experienceData = [
     {
+      company: "Accenture",
+      location: "Hyderabad, IN",
+      role: "AEH | Data Engineer",
+      duration: "Jul 2026 - Present",
+      experience: [
+        "Undergoing role-based technical training focused on Google Cloud Platform (GCP), Data Engineering, and cloud-based data processing.",
+        "Building hands-on experience with BigQuery, Cloud Storage, Pub/Sub, Dataflow, and Apache Spark through practical labs and exercises.",
+        "Learning data ingestion, transformation, processing, and analytics workflows using Google Cloud services and Apache Spark.",
+      ],
+      skills: [
+        "Google Cloud Platform",
+        "BigQuery",
+        "Cloud Storage",
+        "Pub/Sub",
+        "Dataflow",
+        "Apache Spark",
+        "Data Engineering",
+        "SQL",
+      ],
+    }
+    , {
       company: "Shipd by Datacurve (YC W24)",
       location: "Remote/US",
       role: "Code Eval Team",

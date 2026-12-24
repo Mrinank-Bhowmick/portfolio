@@ -17,6 +17,7 @@ const Contact = () => {
         <Link
           href="https://www.linkedin.com/in/mrinank-bhowmick/"
           target="_blank"
+          rel="noopener noreferrer"
           className="group relative flex items-center gap-4 bg-zinc-900/30 border border-white/5 hover:border-gold-500/50 p-6 rounded-2xl transition-all duration-300 hover:shadow-[0_0_30px_-10px_rgba(245,142,11,0.3)] overflow-hidden"
         >
           {/* Decorative corner accent */}
@@ -35,6 +36,7 @@ const Contact = () => {
         <Link
           href="https://x.com/mrinank110"
           target="_blank"
+          rel="noopener noreferrer"
           className="group relative flex items-center gap-4 bg-zinc-900/30 border border-white/5 hover:border-gold-500/50 p-6 rounded-2xl transition-all duration-300 hover:shadow-[0_0_30px_-10px_rgba(245,142,11,0.3)] overflow-hidden"
         >
           {/* Decorative corner accent */}
@@ -53,6 +55,7 @@ const Contact = () => {
         <Link
           href="https://github.com/Mrinank-Bhowmick/"
           target="_blank"
+          rel="noopener noreferrer"
           className="group relative flex items-center gap-4 bg-zinc-900/30 border border-white/5 hover:border-gold-500/50 p-6 rounded-2xl transition-all duration-300 hover:shadow-[0_0_30px_-10px_rgba(245,142,11,0.3)] overflow-hidden"
         >
           {/* Decorative corner accent */}

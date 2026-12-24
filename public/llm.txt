@@ -20,6 +20,17 @@ He has worked across multiple programming languages and tech stacks to build imp
 
 ## Work Experience
 
+### Accenture — AEH | Data Engineer
+**Duration:** July 2026 – Present | Hyderabad, India
+
+- Undergoes role-based technical training focused on Google Cloud Platform (GCP), Data Engineering, and cloud-based data processing.
+- Builds hands-on experience with BigQuery, Cloud Storage, Pub/Sub, Dataflow, and Apache Spark through practical labs and exercises.
+- Learns data ingestion, transformation, processing, and analytics workflows using Google Cloud services and Apache Spark.
+
+**Technologies:** Google Cloud Platform, BigQuery, Cloud Storage, Pub/Sub, Dataflow, Apache Spark, Data Engineering, SQL
+
+---
+
 ### Shipd by Datacurve (YC W24) — Code Eval Team
 **Duration:** December 2025 – April 2026 | Remote/US
 

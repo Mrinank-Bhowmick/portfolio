@@ -1,4 +1,3 @@
-import React from "react";
 import { FaTrophy, FaAward } from "react-icons/fa";
 
 const Achievements = () => {

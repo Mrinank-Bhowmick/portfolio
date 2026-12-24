@@ -31,7 +31,7 @@ export function Project({
       <div className="relative w-full aspect-video overflow-hidden border-b border-white/5">
         <Image
           src={projectImg}
-          alt={title}
+          alt={`${title} project preview`}
           fill
           className="object-cover transition-transform duration-700 group-hover:scale-105"
           sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"

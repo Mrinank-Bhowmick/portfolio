@@ -132,7 +132,7 @@ const Projects = () => {
               <Image
                 className="object-cover group-hover:scale-105 transition-transform duration-500"
                 src="/mem0.webp"
-                alt="mem0"
+                alt="Mem0 AI — memory layer for AI agents"
                 fill
                 sizes="(max-width: 768px) 100vw, 50vw"
               />
@@ -175,7 +175,7 @@ const Projects = () => {
               <Image
                 className="object-cover group-hover:scale-105 transition-transform duration-500"
                 src="/mastra.webp"
-                alt="Mastra AI framework"
+                alt="Mastra AI — TypeScript AI framework"
                 fill
                 sizes="(max-width: 768px) 100vw, 50vw"
               />
@@ -217,7 +217,7 @@ const Projects = () => {
               <Image
                 className="object-cover group-hover:scale-105 transition-transform duration-500"
                 src="/nettacker.webp"
-                alt="Nettacker Project"
+                alt="OWASP Nettacker — automated penetration testing framework"
                 fill
                 sizes="(max-width: 768px) 100vw, 50vw"
               />
